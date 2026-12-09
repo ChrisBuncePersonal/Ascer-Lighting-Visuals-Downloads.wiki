@@ -4,6 +4,8 @@ Ascer runs automated DMX lighting and video for DJ sets, venues and mobile rigs.
 
 [Public downloads repository](https://github.com/ChrisBuncePersonal/Ascer-Lighting-Visuals-Downloads)
 
+[Open the illustrated user guide on Ascer Studio](https://ascerstudio.com/ascer-lighting-user-guide) for numbered controls, moving-head calibration and both Deck Bridge screens side by side.
+
 [Download and install](#download-and-install) · [First launch and rehearsal](#first-launch-and-rehearsal) · [Choose your show input](#choose-your-show-input) · [Perform](#perform) · [Lighting](#lighting) · [Video](#video) · [Pair Deck Bridge](#pair-deck-bridge) · [Updates](#updates) · [Troubleshooting](#troubleshooting) · [More setup notes](#more-setup-notes)
 
 ## Download and install
@@ -61,7 +63,7 @@ In **Lighting → Venue room**, set the room dimensions, position the fixtures a
 
 ### Generate and edit looks
 
-1. In **Lighting → Venue presets**, choose **Build venue presets** after patching the venue. Select a song phrase, then a family and a variant. Click **Play** in the preview to watch the look.
+1. In **Lighting → Venue presets**, choose **Build presets** after patching the venue. Select a song phrase, then a family and a variant. Click **Play** in the preview to watch the look.
 2. Use **Edit family** to change the style or movement. Use the variant editor to adjust the palette. **+ Family** and **+ Variant** add your own options. **Manual scenes** is where you create, edit, duplicate or preview an operator-selected scene.
 3. Save the project when the looks are ready. If you manually choose **Rebuild presets**, read the confirmation before proceeding. That action can replace preset edits.
 
@@ -72,6 +74,8 @@ In **Lighting → Venue room**, set the room dimensions, position the fixtures a
 3. Check the patch and preview, then click **Enable selected lighting output**. Test one fixture at low intensity, check movement and colour, and verify blackout before running the whole rig. Use **Disable output** before changing wiring or pack-down. Use fixture effects within the venue’s operating procedures.
 
 ## Video
+
+Video is a work in progress. For a lighting-only show, leave **Video engine** off under **Setup → Run on this computer**.
 
 1. Enable **Video engine** in **Setup → Run on this computer**. Open **Video** and select a cell on one of the three layers for base visuals, text or logos, and accents.
 2. Add a video file, image or logo, text, or a built-in generator. Work in **Clip** to change the selected item, **Layer** to change how items on that layer are chosen, and **Composition** to set up the combined output.
